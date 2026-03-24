@@ -1,0 +1,61 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: min(460px, 100%);
+}
+
+.chat-shell {
+  height: min(72vh, 760px);
+}
+
+.chat-body {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chat-message {
+  max-width: 80%;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+}
+
+.chat-message-user {
+  align-self: flex-end;
+  background: #1f6f4a;
+  color: #f7fff9;
+}
+
+.chat-message-assistant {
+  align-self: flex-start;
+  background: #eaf1eb;
+  color: #203026;
+}
+
+.chat-meta {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+  margin-bottom: 0.35rem;
+}
+
+.source-badge {
+  text-decoration: none;
+}

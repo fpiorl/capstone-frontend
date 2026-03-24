@@ -142,6 +142,7 @@ const ChatPage = () => {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
             />
+            // TODO Maybe a reset button
             <Button type="submit" disabled={sending}>
               {sending ? <Spinner animation="border" size="sm" /> : 'Send'}
             </Button>
@@ -151,5 +152,6 @@ const ChatPage = () => {
     </div>
   )
 }
+
 
 export default ChatPage
